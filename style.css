@@ -1,0 +1,107 @@
+body {
+    margin: 0;
+    font-family: Tahoma;
+    background-color: whitesmoke;
+    text-align: center;
+}
+
+header {
+    background-color: #8d0929;
+    color: white;
+    padding: 15px;
+}
+
+.search {
+    margin: 15px;
+}
+
+.search input {
+    width: 70%;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+}
+
+.search button {
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+}
+
+.banner {
+    position: relative;
+    margin: 15px;
+}
+
+.banner img {
+    width: 100%;
+    height: 300px;
+    border-radius: 10px;
+}
+
+.banner-text {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    color: #8d0929;
+}
+
+.title {
+    color: #8d0929;
+    margin: 25px;
+}
+
+.categories {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+
+.categories img {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+}
+
+.offer {
+    background-color: #a20d45;
+    color: white;
+    margin: 25px;
+    padding: 15px;
+    border-radius: 20px;
+}
+
+.products {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 15px;
+}
+
+.product {
+    background-color: white;
+    width: 180px;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.product img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+}
+
+.product button {
+    background-color: #a20d45;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+footer {
+    background-color: white;
+    padding: 20px;
+    margin-top: 30px;
+}
